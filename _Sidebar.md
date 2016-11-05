@@ -1,5 +1,5 @@
 - Product Overview
-- [https://github.com/ikoif/my-wardrobe/wiki/Roadmap](Roadmap)
+- [Roadmap](https://github.com/ikoif/my-wardrobe/wiki/Roadmap)
     - MVP
     - Beta Phase
     - Production Release
